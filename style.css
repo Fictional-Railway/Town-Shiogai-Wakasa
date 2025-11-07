@@ -242,3 +242,17 @@ body {
 .news{
     list-style: none;
 }
+
+.title-a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.last{
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.last:hover{
+    text-decoration: underline;
+}
