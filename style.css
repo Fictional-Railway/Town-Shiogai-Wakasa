@@ -1,0 +1,244 @@
+/* リセット */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family:Arial, Helvetica, sans-serif;
+  background-color: #f8fdfd;
+  color: #333;
+
+}
+.site-header {
+  background-color: #005d82;
+  color: #fff;
+}
+.header-inner {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.global-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+}
+.global-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+.global-nav a:hover {
+  text-decoration: underline;
+}
+.main {
+  width: 90%;
+  max-width: 1200px;
+}
+.section {
+  margin-bottom: 3rem;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+.section h2 {
+  font-size: 1.6rem;
+  color: #005d82;
+  border-bottom: 3px solid #005d82;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+.image‐gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.image‐gallery img {
+  width: calc(33% - .66rem);
+  height: auto;
+  border-radius: 5px;
+}
+.culture‐list, .access‐list {
+  list-style: disc inside;
+  margin-top: 0.8rem;
+}
+.contact p {
+  margin: 0.6rem 0;
+}
+.site-footer {
+  background-color: #005d82;
+  color: #fff;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+.footer-inner {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-inner a {
+  color: #fff;
+  text-decoration: none;
+}
+.footer-inner a:hover {
+  text-decoration: underline;
+}
+
+
+/* ハンバーガーメニューボタン */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 25px;
+  height: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 1001; /* ナビより前面に */
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  background-color: #fff;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* ハンバーガーがXになるアニメーション */
+.hamburger.open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* モバイル対応 */
+@media (max-width: 768px) {
+  .header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .global-nav {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 70%;
+    height: 100%;
+    background-color: #005d82;
+    flex-direction: column;
+    padding-top: 5rem; /* ヘッダー分の余白を確保 */
+    transition: right 0.3s ease;
+    z-index: 1000;
+  }
+
+  .global-nav ul {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: left;
+    padding-left: 1.5rem;
+  }
+
+  .global-nav a {
+    font-size: 1.2rem;
+  }
+
+  .global-nav.open {
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+.site-title-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.site-title {
+  font-size: 1.8rem;
+  margin-top: 0.2rem;
+  margin-bottom: -5px;
+}
+
+.site-title-en {
+  font-size: 1rem;
+  color: #dfefff;
+  font-weight: normal;
+  margin-bottom: 4px;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 80vh; /* 画面の約80% */
+  background: url('./img/hero-img.png') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-overlay {
+  text-align: center;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.4); /* 背景の画像を少し暗くして文字を読みやすく */
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.hero h1 {
+    font-size:30px;
+  margin-bottom: 0.5rem;
+}
+
+.hero-en {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+  color: #dfefff;
+}
+
+.hero-sub {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background-color: #005d82;
+  color: #ffffff;
+  font-weight: 550;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #005d82;
+  text-decoration: underline;
+}
+
+@media screen and (min-width: 600px) {
+  .if-br {
+    display: none;
+  }
+}
+
+.news{
+    list-style: none;
+}
