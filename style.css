@@ -11,12 +11,12 @@ body {
 
 }
 .site-header {
-  background-color: #005d82;
-  color: #fff;
+  background-color: #ffffff;
 }
 .header-inner {
   width: 90%;
   max-width: 1200px;
+  padding-top: 12px;
   margin: 0 auto;
   display: flex;
   align-items: center;
@@ -44,6 +44,10 @@ body {
   margin-bottom: 3rem;
   margin-left: 10px;
   margin-right: 10px;
+  background: #f4f9ff;
+  padding: 20px;
+  border: #003366 solid 1.3px;
+  border-radius: 5px;
 }
 .section h2 {
   font-size: 1.6rem;
@@ -52,6 +56,24 @@ body {
   padding-bottom: 0.4rem;
   margin-bottom: 1rem;
 }
+
+.index-section{
+  font-size: 1.6rem;
+  color: #005d82;
+  border-bottom: 3px solid #005d82;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.kako {
+  text-decoration: none;
+  color: #333;
+}
+
+.kako:hover {
+  color: #003366;
+}
+
 .image‐gallery {
   display: flex;
   flex-wrap: wrap;
@@ -106,7 +128,7 @@ body {
 .hamburger span {
   display: block;
   height: 3px;
-  background-color: #fff;
+  background-color: #000000;
   border-radius: 2px;
   transition: all 0.3s ease;
 }
@@ -161,12 +183,6 @@ body {
   .hamburger {
     display: flex;
   }
-}
-
-.site-title-wrapper {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
 }
 
 .site-title {
@@ -240,8 +256,55 @@ body {
 }
 
 .news{
-    list-style: none;
+    list-style:none;
 }
+
+.news-li {
+  padding-left: 5px;
+}
+
+.motto {
+  position: relative;
+  text-decoration: none;
+  color: #005d82;
+  font-weight: bold;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+.motto::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+
+  /* 破線の背景 */
+  background-image: linear-gradient(to right, #005d82 50%, transparent 50%);
+  background-size: 10px 2px;  /* 破線パターン */
+  
+  transform: scaleX(0);       /* 最初は非表示 */
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+/* ホバーで線を表示 */
+.motto:hover::after {
+  transform: scaleX(1);
+  animation: dash-move 1s linear infinite; /* ← 破線を動かす */
+}
+
+/* 破線アニメーション */
+@keyframes dash-move {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 10px 0;
+  }
+}
+
 
 .title-a{
     text-decoration: none;
@@ -255,4 +318,271 @@ body {
 
 .last:hover{
     text-decoration: underline;
+}
+
+/* ロゴエリア全体のコンテナ */
+.site-title-wrapper {
+    /* 中央寄せを解除し、左側やヘッダー内の配置に合わせやすいようにする */
+    display: block; 
+    /* リンク全体がロゴエリアとして機能するようにパディングを設定しても良い */
+    /* padding: 10px 0; */
+}
+
+/* リンク全体 (クリック可能エリア) */
+.title-a {
+    /* リンクの下線を消す */
+    text-decoration: none;
+    /* 色を濃い青（海っぽい・信頼感のある色）に変更 */
+    color: #004d99; 
+    /* ブロック要素にして、全体の配置を調整しやすくする */
+    display: block; 
+}
+
+/* メインタイトル (汐崖町) */
+.site-title {
+    /* フォントサイズを調整（ヘッダーに入れるなら少し小さめに） */
+    font-size: 1.8em; 
+    /* マージンをリセット（親要素の設定で調整するため） */
+    margin: 0; 
+    /* 太字にして、目立たせる */
+    font-weight: 700; 
+    /* 字間を少し詰めて、締まった印象に */
+    letter-spacing: -1px; 
+}
+
+/* 英語表記 (Shiogai Town) */
+.site-title-en {
+    /* フォントサイズを小さめに */
+    font-size: 0.8em; 
+    /* 色を少し薄くして、サブ情報であることを示す */
+    color: #4a86b9; 
+    /* マージンをリセット */
+    margin: 0; 
+    /* タイトルとの位置を調整 */
+    margin-top: -5px; 
+    /* 大文字にして、公式感とスタイリッシュさを出す */
+    text-transform: uppercase; 
+    /* 字間を広げて、デザイン性を出す */
+    letter-spacing: 2px; 
+}
+
+/* ホバーエフェクト（マウスを乗せた時） */
+.title-a:hover .site-title,
+.title-a:hover .site-title-en {
+    /* マウスを乗せたら少し色が濃くなる */
+    color: #003366; 
+}
+
+/* ===== クイック情報バー ===== */
+
+.quick-bar {
+  width: 100%;
+  border-bottom: 1px solid #dce8ef;
+  padding: 10px 0;
+  margin-bottom: 1.5rem;
+}
+
+.quick-inner {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+/* キーワード */
+.kw-box {
+  flex: 1;
+  min-width: 260px;
+}
+
+.kw-title {
+  font-weight: bold;
+  color: #005d82;
+  margin-right: 8px;
+}
+
+.kw-list {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 4px 0;
+}
+
+.kw-chip {
+  background: #ffffff;
+  border: 1px solid #94c9da;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  white-space: nowrap;
+  cursor: pointer;
+  color: #005d82;
+}
+
+/* 緊急速報 */
+.alert-box {
+  flex: 1 1 100%;
+  background: rgba(255, 180, 180, 0.25);
+  border: 1px solid rgba(200, 60, 60, 0.4);
+  padding: 10px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.alert-icon {
+  font-size: 1.3rem;
+}
+
+.alert-text {
+  flex: 1;
+  font-weight: bold;
+}
+
+.alert-close {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  color: #a40000;
+  cursor: pointer;
+}
+
+/* 防災行政無線ボタン */
+.pa-button {
+  background: #005d82;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.pa-button:hover {
+  background: #004766;
+}
+
+/* スマホ */
+@media (max-width: 768px) {
+  .kw-box {
+    order: 1;
+  }
+  .alert-box {
+    order: 3;
+  }
+  .pa-button {
+    order: 2;
+  }
+}
+
+
+.population-table {
+  width: 100%;
+  max-width: 500px;
+  border-collapse: collapse;
+  margin: 0.8rem 0;
+}
+
+.population-table th,
+.population-table td {
+  border: 1px solid #005d82;
+  padding: 0.5rem 0.8rem;
+  text-align: left;
+}
+
+.population-table th {
+  background-color: #dff3fc;
+  color: #005d82;
+  width: 40%;
+}
+
+.population-table td {
+  background-color: #f8fdfd;
+  color: #333;
+}
+
+.kyouchou {
+  font-weight: 900;
+}
+
+.kyouchou-coast {
+  font-weight: 900;
+  color: rgb(255, 196, 0);
+}
+
+.kyouchou-santo-line {
+  font-weight: 900;
+  color: #fb5454;
+}
+
+
+
+.culture-list.official-style {
+  list-style: none;       /* デフォルトの箇条書きを消す */
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;             /* 各項目の間隔を広げる */
+}
+
+.culture-list.official-style li {
+  background-color: #eaf3f8; /* 薄い水色で公式感 */
+  border-left: 4px solid #005d82; /* 目印になるライン */
+  padding: 0.8rem 1rem;
+  border-radius: 5px;
+}
+
+.culture-list.official-style strong {
+  color: #005d82;         /* 濃い青で強調 */
+  font-weight: 700;
+}
+
+.culture-list.official-style span {
+  color: #333;            /* 読みやすい本文色 */
+  margin-left: 0.5rem;
+}
+
+/* 文化・名物・産業セクション共通 */
+.official-style {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.official-style li {
+  background-color: #eaf3f8;
+  border-left: 4px solid #005d82;
+  padding: 0.8rem 1rem;
+  border-radius: 5px;
+}
+
+.official-style strong {
+  color: #005d82;
+  font-weight: 700;
+}
+
+.official-style span {
+  color: #333;
+  margin-left: 0.5rem;
+}
+
+/* アクセスセクションのh3デザイン */
+.access h3 {
+  font-size: 1.2rem;           /* h2より少し小さめ */
+  color: #005d82;              /* コーポレートカラー */
+  border-left: 4px solid #005d82; /* 左ラインで強調 */
+  padding-left: 0.6rem;        /* テキストとラインの距離 */
+  margin-top: 1rem;
+  margin-bottom: 0.6rem;
+  font-weight: 700;            /* 太字に */
+}
+
+.access-list li {
+  margin-bottom: 0.5rem;       /* 各項目の間隔 */
 }

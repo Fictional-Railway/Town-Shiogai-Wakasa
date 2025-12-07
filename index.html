@@ -49,64 +49,188 @@
 
     <br>
 
+    
+
+    <!-- ▼▼ クイック情報バー：ここを追加！ ▼▼ -->
+     <div class="section">
+<section class="quick-bar">
+  <div class="quick-inner">
+    <h2 class="index-section">index/目次</h2>
+    <!-- キーワード -->
+    <div class="kw-box">
+      <span class="kw-title">キーワード (横スクロール)</span>
+      <div class="kw-list" id="kw-list">
+<span class="kw-chip">住民票・引っ越し</span>
+<span class="kw-chip">子育て・教育</span>
+<span class="kw-chip">ゴミ・リサイクル</span>
+<span class="kw-chip">医療・福祉</span>
+<span class="kw-chip">仕事・産業</span>
+<span class="kw-chip">防災・安全</span>
+<span class="kw-chip">生活環境・ペット</span>
+<span class="kw-chip">税金・保険</span>
+
+      </div>
+      <br>
+      <a class="motto" href="./kw-motto.html">もっと見る…</a>
+      <br>
+    </div>
+
+    <!-- 緊急速報 -->
+    <div class="alert-box" id="alert-box">
+      <span class="alert-icon">⚠</span>
+      <div class="alert-text">
+        該当する情報はありません。<br><a class="kako" href="./past-alert.html">過去の情報を表示</a>
+      </div>
+      <button class="alert-close" id="alert-close">×</button>
+    </div>
+
+    <!-- 防災行政無線 -->
+    <button class="pa-button" id="pa-button">
+      📢 防災行政無線（最新）
+    </button>
+
+  </div>
+</section>
+</div>
+<!-- ▲▲ 追加ここまで！ ▲▲ -->
+
+
     <section id="top-news" class="section news">
       <h2>最新のお知らせ</h2>
       <ul class="news">
-        <li>2025‑11‑01 「崖祭り」開催日が決定しました。</li>
-        <li>2025‑10‑20 海岸景観道路の夜間通行止めのお知らせ</li>
-        <li>2025‑09‑15 漁港直売所「汐崖マルシェ」リニューアルオープン</li>
+        <li class="news-li">2025‑11‑01 「崖祭り」開催日が決定しました。</li>
+        <li class="news-li">2025‑10‑20 海岸景観道路の夜間通行止めのお知らせ</li>
+        <li class="news-li">2025‑09‑15 漁港直売所「汐崖マルシェ」リニューアルオープン</li>
       </ul>
+      <br>
+      <a class="motto" href="#">もっと見る…</a>
     </section>
 
     <section id="geography" class="section">
       <h2>位置・地理</h2>
-      <p>本町は、若狭県北部、海に面した町です。北側は 若狭湾 に接しており、漁港や美しい海岸線が特徴です。西側は 渡町、東側は 物部市（B市）と接しています。</p>
+      <p>本町は若狭県北部、海に面した町です。北側は若狭湾に接しており、漁港や美しい海岸線が特徴です。西側は渡町、南側は物部市と接しています。また、汐崖浦を隔てた対岸には物部市が位置しています。</p>
       <p>海岸には断崖・岩場が続き、町名「汐崖町（しおがいちょう）」の由来ともなっています。</p>
-      <div class="image‐gallery">
-        <img src="images/coast_cliff.jpg" alt="海岸の断崖絶壁">
-        <img src="images/fishing_port.jpg" alt="漁港の風景">
-        <img src="images/sea_view.jpg" alt="若狭湾を望む海景色">
+      <div class="geo-img">
+      <img src="https://example.com/images/photo.jpg" width="50%" alt="若狭県の地図">
+      <p>若狭県の地図</p>
       </div>
+      <br>
+      <a class="motto" href="#">もっと見る…</a>
     </section>
 
-    <section id="industry" class="section">
-      <h2>産業・経済</h2>
-      <h3>漁業</h3>
-      <p>若狭湾で捕れるタイ・サバ・アジなどが名産で、漁師町としての歴史と共に地域経済を支えています。</p>
-      <h3>観光業</h3>
-      <p>断崖絶壁・海岸景観道路・展望台・灯台などを活かし、ドライブ・散策・撮影スポットとして人気があります。</p>
-      <h3>加工・直売</h3>
-      <p>漁港直結の海鮮直売所や、小規模な海運・加工業もあり、「新鮮・地元」ならではの価値を提供しています。</p>
-    </section>
+<section id="industry" class="section">
+  <h2>産業・経済</h2>
 
-    <section id="culture" class="section">
-      <h2>文化・名物</h2>
-      <ul class="culture‐list">
-        <li><strong>季節イベント：</strong>潮干狩り・海水浴が春〜夏の定番です。</li>
-        <li><strong>祭り：</strong>「崖祭り（がけまつり）」では海の安全・豊漁を祈願し、断崖沿いで花火・灯篭流しを行います。</li>
-        <li><strong>特産品：</strong>「汐崖昆布」「岩海苔」、刺身用新鮮魚介類が自慢です。</li>
-      </ul>
-    </section>
+  <ul class="industry-list official-style">
+    <li>
+      <strong>漁業：</strong>
+      <span>若狭湾で捕れるタイ・サバ・アジなどが名産で、漁師町としての歴史と共に地域経済を支えています。</span>
+    </li>
+    <li>
+      <strong>観光業：</strong>
+      <span>断崖絶壁・海岸景観道路・展望台・灯台などを活かし、ドライブ・散策・撮影スポットとして人気があります。</span>
+    </li>
+    <li>
+      <strong>加工・直売：</strong>
+      <span>漁港直結の海鮮直売所や、小規模な海運・加工業もあり、「新鮮・地元」ならではの価値を提供しています。</span>
+    </li>
+  </ul>
 
-    <section id="population" class="section">
-      <h2>人口・町の雰囲気</h2>
-      <p>人口は約1万5千人程度。海に面した静かな漁師町で、中心には港町らしい商店街が広がり、高台には展望台・灯台があり、海岸沿いの遊歩道は散策に最適です。</p>
-    </section>
+  <br>
+  <a class="motto" href="#">もっと見る…</a>
+</section>
 
-    <section id="access" class="section">
-      <h2>交通・アクセス</h2>
-      <ul class="access‐list">
-        <li>物部市・甲日市(K市)方面へ向かう道路が整備されています。</li>
-        <li>小型漁港から観光用遊覧船や漁業船が出港しています。</li>
-        <li>海岸沿いの景観道路はドライブ・サイクリングスポットとして人気です。</li>
-      </ul>
-    </section>
+
+<section id="culture" class="section">
+  <h2>文化・名物</h2>
+  
+  <ul class="culture-list official-style">
+    <li>
+      <strong>季節イベント：</strong>
+      <span>潮干狩り・海水浴など、春〜夏に楽しめる定番の行事があります。</span>
+    </li>
+    <li>
+      <strong>祭り：</strong>
+      <span>「崖祭（がけまつり）」では海の安全・豊漁を祈願し、断崖沿いで花火や灯篭流しを行います。</span>
+    </li>
+    <li>
+      <strong>特産品：</strong>
+      <span>「汐崖昆布」「岩海苔」、刺身用の新鮮魚介類が自慢です。</span>
+    </li>
+  </ul>
+  <br>
+  <a class="motto" href="#">もっと見る…</a>
+</section>
+
+
+<section id="population" class="section">
+  <h2>人口・町の雰囲気</h2>
+
+  <table class="population-table">
+    <tr>
+      <th>人口</th>
+      <td>15,782人</td>
+    </tr>
+    <tr>
+      <th>世帯数</th>
+      <td>6,531世帯</td>
+    </tr>
+    <tr>
+      <th>男性人口</th>
+      <td>7,210人</td>
+    </tr>
+    <tr>
+      <th>女性人口</th>
+      <td>7,954人</td>
+    </tr>
+  </table>
+
+  <p>海に面した静かな漁師町で、中心には港町らしい商店街が広がり、高台には展望台・灯台があり、海岸沿いの遊歩道は散策に最適です。</p>
+
+  <br>
+  <a class="motto" href="#">もっと見る…</a>
+</section>
+
+<section id="access" class="section access">
+  <h2>交通・アクセス</h2>
+
+  <!-- 鉄道 -->
+  <h3>鉄道</h3>
+  <ul class="access-list">
+    <li>物部・江崎・伊舟・渡方面： <span class="kyouchou-coast">若狭海岸線</span></li>
+    <li>三都（若狭市・兵府市・物部市）方面： <span class="kyouchou-santo-line">国鉄三都線（物部乗換）</span></li>
+    <li>汐崖駅周辺には商店街や観光案内所が整備されています。</li>
+  </ul>
+
+  <!-- 道路 -->
+  <h3>道路</h3>
+  <ul class="access-list">
+    <li>最寄りIC： <span class="kyouchou">伊舟IC（若狭湾自動車道）</span></li>
+    <li>三都（若狭市・兵府市・物部市）方面： <span class="kyouchou">若狭三都自動車道</span></li>
+    <li>海岸沿いの景観道路はドライブ・サイクリングスポットとして人気です。</li>
+  </ul>
+
+  <!-- 航路 -->
+  <h3>航路</h3>
+  <ul class="access-list">
+    <li><span class="kyouchou">汐崖港ー金沢港</span>（1日1往復）</li>
+    <li><span class="kyouchou">汐崖港ー米子港</span>（1日2往復）</li>
+    <li>その他遊覧船等</li>
+    <li>海の景観を楽しみながらの移動が可能です。</li>
+  </ul>
+
+  <br>
+  <a class="motto" href="#">もっと見る…</a>
+</section>
+
 
     <section id="contact" class="section contact">
       <h2>町役場・お問い合わせ</h2>
-      <p>住所：〒89##-####</p>
-      <p>TEL：000‑1234‑5678　FAX：000‑1234‑5679</p>
-      <p>メール：info@town-shiogai-wakasa.com</p>
+      <p>汐崖町役場 法人番号：7191453795136</p>
+      <p>住所：〒8933-0012 若狭県早手郡汐崖町上山205
+      </p>
+      <p>TEL：000‑1234‑5678</p>
+      <p>FAX：000‑1234‑5679</p>
     </section>
   </main>
 

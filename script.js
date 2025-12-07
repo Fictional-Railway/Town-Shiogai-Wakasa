@@ -62,3 +62,19 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 });
 
+// ===== 緊急速報の閉じるボタン =====
+document.getElementById("alert-close").addEventListener("click", () => {
+  document.getElementById("alert-box").style.display = "none";
+});
+
+// ===== 防災行政無線ボタン =====
+document.getElementById("pa-button").addEventListener("click", () => {
+  alert("【防災行政無線・最新】\n現在、避難を要する情報はありません。");
+});
+
+// ===== キーワードクリック動作 =====
+document.querySelectorAll(".kw-chip").forEach(chip => {
+  chip.addEventListener("click", () => {
+    alert(`キーワード検索：${chip.textContent}`);
+  });
+});
